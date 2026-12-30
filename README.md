@@ -1,6 +1,6 @@
 ![Sudheer Babu Golla, M.Tech in Robotics and Artificial Intelligence, IIT Guwahati](./banner.png)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B7079?style=for-the-badge&logo=githubpages&logoColor=white)](https://gollasudheerbabu09-debug.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sudheer321/) [![Email](https://img.shields.io/badge/Email-2D383E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gollasudheerbabu09@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B7079?style=for-the-badge&logo=githubpages&logoColor=white)](https://gollasudheerbabu09-debug.github.io/gollasudheerbabu09-debug/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sudheer321/) [![Email](https://img.shields.io/badge/Email-2D383E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gollasudheerbabu09@gmail.com)
 
 ## Hi, I'm Sudheer 👋
 
